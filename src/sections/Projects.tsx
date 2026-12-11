@@ -14,9 +14,9 @@ const projects = [
     description:
       "My personal developer portfolio, designed to showcase my experience, technical skills and projects through a responsive interface with interactive 3D particle animations.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Three.js"],
-    demo: "",
+    demo: "https://arulselvam-portfolio.vercel.app/",
     github: "https://github.com/Arulselvam11/arulselvam-portfolio",
-    status: "In Progress",
+    status: "Live",
   },
 ];
 

@@ -1,4 +1,5 @@
-const email = "your.email@example.com";
+
+const email = "arulselvamanandraj@gmail.com";
 
 export default function Contact() {
   return (
@@ -22,6 +23,10 @@ export default function Contact() {
       >
         Say Hello →
       </a>
+
+      <p className="mt-5 text-sm text-muted">
+        {email}
+      </p>
     </section>
   );
 }
