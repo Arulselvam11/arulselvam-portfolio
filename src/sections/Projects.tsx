@@ -24,7 +24,7 @@ export default function Projects() {
   return (
     <section id="projects" className="scroll-mt-24 py-24">
       <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-muted">
-        What I've built
+        What I&apos;ve built
       </p>
 
       <h2 className="mb-10 text-3xl font-semibold tracking-tight sm:text-4xl">
